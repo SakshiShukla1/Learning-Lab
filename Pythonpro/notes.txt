@@ -1,0 +1,187 @@
+some info of math library:-
+
+math.floor() = gives closest number below value
+ex: 3.5 = 3, -3.5 = -4
+
+trunc() = closest number towards zero
+ex: 2.8 = 2, -2.8 = -2 
+
+0o34 => octal
+0x34 => hexa
+0b => binary literals
+
+oct() , bin() , hex()
+
+bitwise operation => eg: x = 1 => x << 2 = 4
+
+random : random.randint(2, 20)
+eg: l1 = ['cold coffee' , 'black coffee' , 'espresso' , 'macha'] >>> random.choice(l1) , >>> random.shuffle(l1)
+
+
+sets:
+
+>>> set = {3,4,5,6}
+>>> set & {2,3,4}
+{3, 4}
+>>> set | {4,6,7}
+{3, 4, 5, 6, 7}
+
+Dictionary:
+
+coffee = {"Cold coffee": "cold" , "black coffee": "Mild" , "espresso": "sweet"}
+>>> coffee["Cold coffee"]
+'cold'
+>>> coffee.get("Cold coffee")
+'cold'
+>>> coffee
+{'Cold coffee': 'cold', 'black coffee': 'Mild', 'espresso': 'sweet'}
+>>> coffee["black coffee"] = "Fresh"
+>>> coffee
+{'Cold coffee': 'cold', 'black coffee': 'Fresh', 'espresso': 'sweet'}
+>>> for cof in coffee:
+...     print(cof)
+... 
+Cold coffee
+black coffee
+espresso
+>>> for cof in coffee:
+...     print(cof, coffee[cof])
+... 
+Cold coffee cold
+black coffee Fresh
+espresso sweet
+>>> for key, value in coffee.items():
+...     print(key, value)
+... 
+Cold coffee cold
+black coffee Fresh
+espresso sweet
+>>> if "Cold coffee" in coffee:
+...     print("Sakshi love Cold coffee")
+... 
+Sakshi love Cold coffee
+>>> if "Chocolate shake" in coffee:
+...     print("Sakshi love Chocolate shake")
+... 
+>>> print(len(coffee))
+3
+
+>>> coffee["Latte"] = "So nocee"
+>>> coffee
+{'Cold coffee': 'cold', 'black coffee': 'Fresh', 'espresso': 'sweet', 'Latte': 'So nocee'}
+>>> coffee.pop("Latte")
+'So nocee'
+>>> coffee
+{'Cold coffee': 'cold', 'black coffee': 'Fresh', 'espresso': 'sweet'}
+
+>>> coffee
+{'Cold coffee': 'cold', 'black coffee': 'Fresh'}
+
+>>> del coffee["Cold coffee"]
+>>> coffee
+{'black coffee': 'Fresh'}
+>>> cof_shop = {
+... "fav_cof": {"cold coffee": "sweet" , "Americano": "royal"},
+... "Class_cof": {"Black coffee": "strong" , "Latte": "no idea"}
+... }
+>>> cof_shop
+{'fav_cof': {'cold coffee': 'sweet', 'Americano': 'royal'}, 'Class_cof': {'Black coffee': 'strong', 'Latte': 'no idea'}}
+>>> cof_shop["fav_cof"]
+{'cold coffee': 'sweet', 'Americano': 'royal'}
+>>> cof_shop["fav_cof"]["Americano"]
+'royal'
+
+>>> square = {x:x**2 for x in range(10)}
+>>> square
+{0: 0, 1: 1, 2: 4, 3: 9, 4: 16, 5: 25, 6: 36, 7: 49, 8: 64, 9: 81}
+>>> square.clear()
+>>> square
+{}
+>>> square
+{}
+>>> keys =["Cold" , "Black" , "Latte"]
+>>> keys
+['Cold', 'Black', 'Latte']
+>>> values = "Delicious"
+>>> new_dict = dict.fromkeys(keys , values)
+>>> new_dict
+{'Cold': 'Delicious', 'Black': 'Delicious', 'Latte': 'Delicious'}
+
+
+Tuple:
+
+
+>>> coffee = ('Black coffee' , 'Americano' , 'Cold coffee')
+>>> coffee
+
+>>> (black , iced , cold) = coffee
+>>> black
+'Black coffee'
+>>> iced
+'Americano'
+>>> cold   
+'Cold coffee'
+>>> 
+>>> type(coffee)
+<class 'tuple'>
+
+
+
+
+
+
+
+What is **kwargs?
+**kwargs allows you to pass any number of keyword arguments to a function.
+
+Inside the function, kwargs becomes a dictionary where keys are the argument names,
+ and values are the values you passed.
+
+ What happens internally?
+When you call:
+
+
+
+print_kwargs(name="Sakshi", power="Understanding")
+Python packs the arguments into a dictionary like this:
+
+
+kwargs = {
+    "name": "Sakshi",
+    "power": "Understanding"
+}
+Inside your function:
+
+
+def print_kwargs(**kwargs):
+    # kwargs is a dictionary
+
+    for key, value in kwargs.items():
+        print(f"{key}: {value}")
+
+You're looping through each key-value pair.
+
+❓ Why use .items()?
+Because kwargs is a dictionary. You need .items() to loop through its keys and values:
+
+
+for key, value in kwargs.items():
+    print(key, value)
+If you use:
+
+kwargs.keys() → only keys
+
+kwargs.values() → only values
+
+kwargs.items() → both key and value as a pair → best for printing or handling both
+
+
+
+
+
+
+What is yield?
+yield is used in generator functions.
+
+A generator is a special kind of function that remembers where it left off and
+ returns values one at a time.

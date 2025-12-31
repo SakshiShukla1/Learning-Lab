@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        h2,p {
+            color: chocolate;
+        }
+        
+        .brown{
+            color:cornflowerblue;
+        }
+        body{
+            background-color: rgb(218, 224, 222);
+        }
+
+        /* Attribute selectors */
+        input[type="text"]{
+            border: 5px solid #212a52
+        }
+
+        /* Desendant selector */
+        article p{
+            font-style:italic;
+            background-color: cadetblue;
+            color:black;
+        }
+        article div p{
+            font-style: oblique;
+            background-color: rgb(156, 180, 180);
+            color:black;
+        }
+
+        /* Child selector */
+       div > p{
+        background-color: rgb(158, 59, 80);
+        font-style: italic;
+        color: antiquewhite;
+       }
+
+       /* Adjacent sibling selector */
+       h1 + p{
+        font-weight: bolder;
+       }
+
+       /* General sibling selector */
+       h2~p{
+        color: dimgray;
+       }
+
+       /* Pseudo-class selector */
+       a:hover{
+        background-color: rgb(172, 172, 218);
+        color:black;
+        padding: 5px;
+       }
+
+       /* Pseudu-element selector */
+       p::first-letter{
+        font-weight: bold;
+        font-size: 30px;
+       }
+
+       /* Grouping selector */
+       h1,h2,h3{
+        color:orange;
+       }
+
+
+
+
+    </style>
+    <link rel="stylesheet" href="first.css">
+</head>
+<body>
+    <h1>This is the heading</h1>
+    <H2>This is the subheading</H2>
+    <h1 style="color:rgb(34, 94, 74)">Lorem ipsum dolor sit, amet consectetur adipisicing.</h1>
+    <p>Lorem ipsum dolor sit amet.</p>
+    <h2>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quidem, molestias.</h2>
+    <h3 class="brown">Lorem ipsum dolor sit amet consectetur adipisicing elit.</h3>
+    <p>   
+   abunde assumenda dignissimos, similique modi ut recusandae maxime odit molestias voluptatem nemo
+     itaque , illo nam necessitatibus totam voluptas nesciunt eligendi?
+    </p>
+    <p class="para">Lorem ipsum dolor sit amet consectetur adipisicing elit. Omnis ea, voluptatum suscipit mollitia, 
+        nesciunt quam consectetur distinctio debitis sapiente asperiores dignissimos!</p>
+    
+    <input type="text" placeholder="enter text here" />
+    <article>
+        <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Totam et ut suscipit quidem commodi animi?</p>
+        <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Totam et ut suscipit quidem commodi animi?</p>
+       
+        <div>
+        <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Totam et ut suscipit quidem commodi animi?</p>
+        </div>
+    </article>
+
+        <div>
+            <p>This is a child</p>
+            <p>This is also a child </p>
+            <section>
+                <p>I am a Descendant </p>
+            </section>
+            <p>I am a child</p>
+        </div>
+
+        <a href="www//google.com">Click here</a>
+
+</body>
+</html>

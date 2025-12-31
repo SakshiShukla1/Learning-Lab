@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BoxModel</title>
+</head>
+<style>
+    /* ::before and ::after element */
+    /* Theyare the pseudo elements that let us  inert content before
+     or after the actual conetn of an HTML element
+     */
+     /* Feature         	What it does
+::before	 Adds content before an element’s content
+::after 	 Adds content after an element’s content
+content	     Must be defined or nothing shows up
+box-sizing	 Controls how width/height is calculated
+border-box	 Includes border and padding inside the box
+      */
+    .example::after{
+        content: " There!";
+        background-color: rgb(197, 159, 111);
+        
+    }
+    
+    .example::before{
+        content: "Hiiiii! ";
+        background-color: crimson;
+        
+    }
+
+    .example::before,.example::after{
+        box-sizing: border-box;
+        display: inline-block;
+        padding: 10px;
+        margin: 8px;
+        border: 2px solid black;
+    }
+
+    .contentbox{
+        box-sizing: content-box;
+        border: 5px solid black;
+        width: 200px;
+        height: 200px;
+        padding: 10px;
+        margin: 10px;
+        display:inline-block;
+    }
+
+    .borderbox{
+        box-sizing:border-box;
+        border: 5px solid black;
+        width: 200px;
+        height: 200px;
+        padding: 10px;
+        margin: 10px;
+        display:inline;
+    }
+    
+</style>
+
+<body>
+    <div class = "contentbox"> This is the content box . This is a type of property used for box sizing. </div>
+    <div class="borderbox"> Thisis border box. This is also the type of box sizing property .</div>
+    <div class="example">Hellooo</div>
+    
+</body>
+</html>

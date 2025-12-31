@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background-color: #8a7979e5;
+            margin:0;
+            padding:0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .responsive-div{
+            width: 100%;
+            max-width: 1200px;
+            padding: 20px;
+            font-size: 25px;
+            background-color: #302d2d93;
+        }
+
+        @media(max-width: 600px){
+            body{
+                align-items: start;
+            }
+            .responsive-div{
+                background-color: #ffffff73;
+            }
+        }
+
+        @media (min-width: 601px) and (max-width: 700px){
+            body{
+                align-items: flex-end;
+            }
+            .responsive-div{
+                background-color: #ffffff3f;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="responsive-div">
+        This dive changes its color and size based on its screen size
+    </div>
+</body>
+</html>

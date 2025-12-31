@@ -1,0 +1,13 @@
+** Important Notes **
+
+ctrl+space: for suggestions
+longpress on alt key and move your cursor whereevr u want to write : for Multiple cursor at the same to reduce writting the same content at the same time
+
+lorem12,23,45,...: for random content means to generate random para , just write lorem and number of how much charecters that content shold have.
+
+div.name(name of the class): it will generate dive with the name of class (the name of the class will be the word that u have written after the . with div)
+
+hold the alt key and select the element which u want to move and press the arrow key: alt(hold)+arrow keys(upwar or downward wherever u want to move that element)
+
+ctrl + ` : to open terminal direct inside vs editor 
+

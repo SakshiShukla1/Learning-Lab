@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    .simple-card {
+  width: 200px;
+  height: 250px;
+  background-color: white;
+  border-radius: 12px;
+  font-family: 'Poppins', sans-serif;
+  margin: 50px auto;
+  padding: 24px;
+  position: relative;
+  text-align: center;
+  box-sizing: border-box;
+}
+
+/* Top border bar */
+.simple-card::before,
+.simple-card::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  width: 100%;
+  height: 8px;
+  background-color: #6a1b9a; /* Solid purple or gradient */
+}
+
+.simple-card::before {
+  top: 0;
+  border-top-left-radius: 12px;
+  border-top-right-radius: 12px;
+}
+
+.simple-card::after {
+  bottom: 0;
+  border-bottom-left-radius: 12px;
+  border-bottom-right-radius: 12px;
+}
+
+.card-title {
+  font-size: 20px;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 16px;
+}
+
+.card-list {
+  list-style-type: disc;
+  padding-left: 20px;
+  color: #555;
+  text-align: left;
+}
+</style>
+<body>
+    <div class="simple-card">
+  <h2 class="card-title">Risk Management Strategies</h2>
+  <ul class="card-list">
+    <li>Predict potential threats</li>
+    <li>Mitigate frauds</li>
+    <li>Optimize portfolio performance</li>
+  </ul>
+</div>
+</body>
+</html>

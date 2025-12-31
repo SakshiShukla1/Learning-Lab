@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Card</title>
+    <style>
+        body{
+            display: grid;
+            justify-content: center;
+            align-items: center;
+        }
+        .Card-container{
+            height: 400px;
+            width: 350px;
+            border: none;
+            border-radius: 10px;
+            background-color: black;
+            display: grid;
+            align-items: center;
+            justify-content: center;
+        }
+        .card{
+            background-color: #fff;
+            height: 300px;
+            width: 300px;
+            display: grid;
+            align-items: center;
+            justify-content: center;
+            border-radius: 10px;
+            box-shadow: 0 0 8px 6px rgba(255, 255, 255, 0.596);
+            
+        }
+
+        .card:hover {
+    transform: scale(1.05);
+    transition: transform 0.3s ease-in-out;
+    box-shadow: 0 0 15px 8px white;
+
+}
+.cont{
+    grid-column: 1/4;
+    margin-top: 15px;
+    margin-bottom: 10px;
+    
+}  
+.detail{
+    display: none;
+} 
+.card:hover .detail{
+    display: block;
+    opacity: 1;
+}
+  
+
+        
+
+    </style>
+</head>
+<body>
+    <div class="Card-container">
+        <div class="card">
+            <div class="image">
+                <img src="../Image/camera.jpg" alt="">
+            </div>
+                <div class="cont-container" style="display: grid;
+                 grid-template-columns: repeat(1, 4fr ) ;
+                  padding-bottom: 130px;">
+                <div class="content cont">The best and cost-effective Camera ever</div>
+                <div class="content detail">Price: $1000</div>
+                <div class="content detail">Buy Now</div>
+        
+             </div>
+        </div>
+
+    </div>
+    
+</body>
+</html>
